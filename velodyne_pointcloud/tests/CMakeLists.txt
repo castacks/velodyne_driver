@@ -20,6 +20,7 @@ target_link_libraries(test_calibration
 
 ament_target_dependencies(test_calibration
   rclcpp
+  ament_index_cpp
 )
 
 target_link_libraries(test_calibration
